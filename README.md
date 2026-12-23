@@ -29,12 +29,12 @@ Output: `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png`)
 
 ```
 Generating 1024x1024 image...
-Written: /tmp/test_output/entry.png
-Size: 12551 bytes (12.3 KiB)
+Written: /tmp/verify_new/entry.png
+Size: 18898 bytes (18.5 KiB)
 Dimensions: 1024x1024
 Gate check: PASS (≤1 MiB)
 Gate check: PASS (≤1024×1024)
-Source chars: 27600
+Source chars: 24294
 entry.txt chars: 1 (lines: 1)
 Deterministic: PASS (identical output on repeated runs)
 ```
